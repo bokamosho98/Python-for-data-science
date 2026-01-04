@@ -1,15 +1,15 @@
-# 🐍 Python for Data Science – Complete Assignment
+#  Python for Data Science – Complete Assignment
 
 ## 👤 Student Information
 
 Name Bokamosho Xilinxa
 Module Python for Data Science
-Role Junior Data Analyst  Data Science Student
+Role Junior Analyst  Data Science Student
 Tools Python, Pandas, NumPy, Matplotlib, Vs code
 
 ---
 
-## 📌 Assignment Overview
+# Assignment Overview
 
 This repository contains a complete Python for Data Science assignment covering four practical data science case studies. The purpose of this assignment is to demonstrate core data science skills using Python, including
 
@@ -27,7 +27,7 @@ All analysis is performed using Python and standard data science libraries, foll
 
 ---
 
-## 🗂️ Repository Structure
+##  Repository Structure
 
 ```
 Data-Analysis-Assignment
@@ -68,7 +68,7 @@ These libraries are standard tools in data science workflows and were used throu
 
 To clean and analyse customer subscription data in order to understand when customers joined, who they are, and how the customer base has evolved over time.
 
-### 🧪 Data Science Tasks Performed
+###  Data Science Tasks Performed
 
  Loaded and explored customer data using Pandas
  Cleaned inconsistent and invalid date formats
@@ -85,13 +85,13 @@ The analysis reveals clear growth trends in customer subscriptions after 2020, w
 
 ---
 
-## 🟦 Question 2 Product Performance Analysis (NovaMart)
+##  Question 2 Product Performance Analysis (NovaMart)
 
-### 🎯 Objective
+###  Objective
 
 To evaluate product performance, identify revenue drivers, and flag underperforming products using Python-based analysis.
 
-### 🧪 Data Science Tasks Performed
+###  Data Science Tasks Performed
 
  Structured product data using Pandas DataFrames
  Handled missing values using statistical imputation
@@ -128,13 +128,13 @@ Patients with high BMI and high disease scores are shown to be at increased risk
 
 ---
 
-## 🟦 Question 4 Health Data Audit (Eastern Cape)
+##  Question 4 Health Data Audit (Eastern Cape)
 
-### 🎯 Objective
+###  Objective
 
 To clean, standardise, and analyse patient health data to support better decision-making in under-resourced clinics.
 
-### 🧪 Data Science Tasks Performed
+###  Data Science Tasks Performed
 
  Removed duplicate records
  Filled missing values responsibly
@@ -145,7 +145,7 @@ To clean, standardise, and analyse patient health data to support better decisio
  Included ethical considerations in code comments
 
 
-## 🎯 Skills Demonstrated
+##  Skills Demonstrated
 
  Python programming for data science
  Data cleaning and preprocessing
